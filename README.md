@@ -60,7 +60,7 @@
 在【撰写器】的文本框里，粘贴下文，然后回车。
 
 ```
-请你访问代码仓库`https://github.com/grandsong/AILIS`，执行它的`AILIS/ai/初始化/0-工作区/!.md`。
+请你访问并执行`https://raw.githubusercontent.com/grandsong/AILIS/refs/heads/main/ai/初始化/0-工作区/!.md`。
 
 ```
 
